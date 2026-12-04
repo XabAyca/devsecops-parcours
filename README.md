@@ -1,7 +1,7 @@
 # Parcours DevSecOps
 
 Formation DevSecOps condensée en 12 semaines, pour développeurs expérimentés.
-Adaptée de la [formation de Stéphane Robert](https://www.stephane-robert.info/docs/devops).
+
 
 Site : https://xabayca.github.io/devsecops-parcours/
 
