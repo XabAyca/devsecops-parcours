@@ -19,7 +19,7 @@ const next = computed(() => {
       <strong v-if="!done">Tu as fini le lab et l'auto-évaluation ?</strong>
       <strong v-else>Semaine terminée, bravo.</strong>
       <span v-if="done && next">
-        Suite : <a :href="withBase(weekLink(next))">Semaine {{ next.num }} — {{ next.title }}</a>
+        Suite : <a :href="withBase(weekLink(next))">{{ next.label }} — {{ next.title }}</a>
       </span>
       <span v-else-if="done">Tu as terminé tout le parcours.</span>
     </div>

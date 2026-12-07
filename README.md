@@ -1,6 +1,6 @@
 # Parcours DevSecOps
 
-Formation DevSecOps condensée en 12 semaines, pour développeurs expérimentés.
+Formation DevSecOps condensée en 16 étapes (12 semaines DevSecOps et 4 semaines de fondations Docker et Kubernetes), pour développeurs expérimentés.
 
 
 Site : https://xabayca.github.io/devsecops-parcours/
@@ -22,7 +22,7 @@ npm run build    # génère docs/.vitepress/dist
 | Chemin | Contenu |
 | --- | --- |
 | `docs/index.md` | Page d'accueil (programme et progression) |
-| `docs/semaines/s01.md` … `s12.md` | Une page par semaine |
+| `docs/semaines/s01.md` … `s12.md`, `f01.md` … `f04.md` | Une page par semaine (S = parcours DevSecOps, F = fondations) |
 | `docs/memo.md` | Mémo des outils |
 | `docs/.vitepress/theme/weeks.ts` | Liste des semaines (titres, blocs, outils) |
 | `docs/.vitepress/theme/store.ts` | Progression dans `localStorage` |

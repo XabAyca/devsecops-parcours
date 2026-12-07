@@ -21,7 +21,7 @@ function reset() {
 <template>
   <div class="home">
     <section class="hero">
-      <p class="kicker">12 semaines · 2 à 3 h par semaine · un seul projet fil rouge</p>
+      <p class="kicker">16 étapes · 2 à 3 h chacune · un seul projet fil rouge</p>
       <h1>Parcours <span class="brand">DevSecOps</span></h1>
       <p class="lead">
         Une version condensée de la formation de Stéphane Robert, écrite pour un développeur expérimenté :
@@ -30,13 +30,13 @@ function reset() {
 
       <div class="progress-card">
         <div class="progress-head">
-          <span><strong>{{ doneCount }}</strong> / {{ WEEKS.length }} semaines terminées</span>
+          <span><strong>{{ doneCount }}</strong> / {{ WEEKS.length }} étapes terminées</span>
           <span class="pct">{{ pct }} %</span>
         </div>
         <div class="bar"><div class="fill" :style="{ width: pct + '%' }" /></div>
         <div class="actions">
           <a v-if="nextWeek" class="btn primary" :href="withBase(weekLink(nextWeek))">
-            {{ doneCount === 0 ? 'Commencer' : 'Reprendre' }} : semaine {{ nextWeek.num }} — {{ nextWeek.title }}
+            {{ doneCount === 0 ? 'Commencer' : 'Reprendre' }} : {{ nextWeek.label }} — {{ nextWeek.title }}
           </a>
           <span v-else class="finished">Parcours terminé. Bravo !</span>
           <a class="btn" :href="withBase('/memo')">Mémo des outils</a>
@@ -63,7 +63,7 @@ function reset() {
     </section>
 
     <section>
-      <Diagram name="roadmap" caption="Feuille de route · 12 semaines, 5 blocs" />
+      <Diagram name="roadmap" caption="Feuille de route · 16 étapes, 6 blocs" />
     </section>
 
     <section v-for="g in groups" :key="g.key" class="group">
@@ -71,7 +71,7 @@ function reset() {
       <div class="weeks">
         <a v-for="w in g.weeks" :key="w.id" class="week" :class="weekStatus(w.id)" :href="withBase(weekLink(w))">
           <div class="week-top">
-            <span class="num">S{{ w.num }}</span>
+            <span class="num">{{ w.label }}</span>
             <span class="badge" :class="weekStatus(w.id)">{{ labels[weekStatus(w.id)] }}</span>
           </div>
           <div class="week-title">{{ w.title }}</div>

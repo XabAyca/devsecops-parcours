@@ -3,7 +3,7 @@ import { WEEKS, BLOCS } from './theme/weeks'
 
 const sidebarGroups = Object.entries(BLOCS).map(([key, label]) => ({
   text: label,
-  items: WEEKS.filter(w => w.bloc === key).map(w => ({ text: `S${w.num} · ${w.title}`, link: `/semaines/${w.id}` })),
+  items: WEEKS.filter(w => w.bloc === key).map(w => ({ text: `${w.label} · ${w.title}`, link: `/semaines/${w.id}` })),
 }))
 
 export default defineConfig({
